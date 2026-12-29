@@ -109,15 +109,6 @@ OficinaMecanica/
 └── pom.xml
 ```
 
-## 🔭 Próximos passos
-
-- [ ] Exigir login em todas as telas e ações administrativas
-- [ ] Guardar as senhas com hash
-- [ ] Ler as credenciais do banco fora do código
-- [ ] Usar o campo `status` para acompanhar cada agendamento
-- [ ] Impedir dois agendamentos no mesmo horário
-- [ ] Adicionar capturas de tela a este README
-
 ## 🌎 English
 
 <details>
